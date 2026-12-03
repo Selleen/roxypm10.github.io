@@ -25,11 +25,11 @@ export default function Home() {
           <h2>{profile.role}</h2>
 
           <p className="hero-description">
-            I'm a Computer Scientist currently pursuing a
-            Master's degree in Software Engineering at
-            Université de Montréal. My research interests
-            focus on digital artworks, especially generative
-            art, and on developing new techniques and
+            I'm currently pursuing a
+            Master's degree in Computer Science with a specialization
+            in Software Engineering at Université de Montréal. 
+            My research interests focus on digital artworks, 
+            especially generative art, and on developing new techniques and
             methodologies to preserve the software and
             cultural heritage of digital art.
           </p>

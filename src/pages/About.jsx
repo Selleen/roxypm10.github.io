@@ -30,7 +30,7 @@ export default function About() {
 
       <p className="page-description">
         My name is Roxana Peña Mendieta and I'm currently
-        pursuing a Master's degree in Software Engineering
+        pursuing a Master's degree in Computer Science with a specialization in Software Engineering 
         at Université de Montréal.
 
         I'm working under the supervision of Prof. Benoit
