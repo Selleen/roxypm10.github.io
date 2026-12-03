@@ -6,5 +6,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: '/roxypm10.github.io/',
+  base: '/',
 })
