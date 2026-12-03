@@ -90,7 +90,7 @@ const industrialExperience = [
     organization: 'IBERANT Technologies, Spain',
     position: 'Full Stack Developer',
     client: 'FI Group, Spain',
-    period: 'February 2024 – August 2025',
+    period: 'February 2024 - July 2025',
     location: 'Fully Remote',
 
     responsibilities: [
