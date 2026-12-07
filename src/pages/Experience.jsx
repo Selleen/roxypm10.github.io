@@ -87,26 +87,32 @@ const teachingExperience = [
 const industrialExperience = [
   {
     id: 1,
-    organization: 'IBERANT Technologies, Spain',
+    organization: 'IBERANT Technologies',
     position: 'Full Stack Developer',
-    client: 'FI Group, Spain',
+    client: '',
     period: 'February 2024 - July 2025',
-    location: 'Fully Remote',
+    location: 'Madrid, Spain',
 
     responsibilities: [
-      'Developed and maintained full-stack web applications for FI Group, contributing to both frontend and backend functionalities.',
+      'Developed and maintained internal web applications using C# and .NET Core backend services.',
 
-      'Implemented and maintained user interfaces using React.js, TypeScript, HTML, and CSS.',
+      'Built and maintained user interfaces using React.js, TypeScript, HTML, and CSS.',
 
-      'Developed backend functionalities using C# and .NET Core.',
+      'Integrated frontend components with backend services through RESTful APIs.',
 
-      'Worked with relational databases, including Microsoft SQL Server and MySQL.',
+      'Worked with Microsoft SQL Server and MySQL to support application data persistence.',
 
-      'Investigated, debugged, and resolved client-reported production issues under time-sensitive conditions.',
+      'Developed and optimized SQL queries to retrieve, process, and manage application data.',
 
-      'Collaborated with a remote development team in an Agile environment, participating in daily stand-ups, Scrum meetings, and sprint reviews.',
+      'Investigated and resolved client-reported production issues under tight deadlines.',
 
-      'Used Azure DevOps to support the software development workflow.',
+      'Refactored existing code to improve readability, modularity, reusability, and maintainability.',
+
+      'Used Git and Azure DevOps for version control, task tracking, and collaborative development.',
+
+      'Used Visual Studio and SQL Server Management Studio for application debugging and database troubleshooting.',
+
+      'Collaborated within an Agile development team following two-week sprints, daily stand-ups, and sprint reviews.',
     ],
 
     technologies: [
@@ -264,9 +270,9 @@ export default function Experience() {
             {item.position}
           </p>
       
-          <p className="experience-client">
+          {/*<p className="experience-client">
             Client: {item.client}
-          </p>
+          </p>*/}
       
           <p className="experience-period">
             {item.period} · {item.location}
